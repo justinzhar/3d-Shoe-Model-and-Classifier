@@ -1,0 +1,197 @@
+{
+  "evaluation": "leave one rack shoe out, including all of its photos",
+  "evaluated": 30,
+  "correct": 22,
+  "per_category": {
+    "casual": {
+      "correct": 0,
+      "total": 5
+    },
+    "athletic": {
+      "correct": 22,
+      "total": 25
+    }
+  },
+  "shoes": [
+    {
+      "id": "01",
+      "reviewed_category": "casual",
+      "held_out_prediction": "athletic",
+      "margin": 0.1547
+    },
+    {
+      "id": "02",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.1353
+    },
+    {
+      "id": "03",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.4059
+    },
+    {
+      "id": "04",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "casual",
+      "margin": -0.0372
+    },
+    {
+      "id": "05",
+      "reviewed_category": "casual",
+      "held_out_prediction": "athletic",
+      "margin": 0.0666
+    },
+    {
+      "id": "06",
+      "reviewed_category": "casual",
+      "held_out_prediction": "athletic",
+      "margin": 0.5782
+    },
+    {
+      "id": "07",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.2254
+    },
+    {
+      "id": "08",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.7183
+    },
+    {
+      "id": "09",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.1248
+    },
+    {
+      "id": "10",
+      "reviewed_category": "casual",
+      "held_out_prediction": "athletic",
+      "margin": 0.4321
+    },
+    {
+      "id": "11",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.3054
+    },
+    {
+      "id": "12",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.0782
+    },
+    {
+      "id": "13",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "casual",
+      "margin": -0.0049
+    },
+    {
+      "id": "14",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.4729
+    },
+    {
+      "id": "15",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.3668
+    },
+    {
+      "id": "16",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.6298
+    },
+    {
+      "id": "17",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.3029
+    },
+    {
+      "id": "18",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.4363
+    },
+    {
+      "id": "19",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.1097
+    },
+    {
+      "id": "20",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.3524
+    },
+    {
+      "id": "21",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.1365
+    },
+    {
+      "id": "22",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.1953
+    },
+    {
+      "id": "23",
+      "reviewed_category": "casual",
+      "held_out_prediction": "athletic",
+      "margin": 0.0622
+    },
+    {
+      "id": "24",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.0478
+    },
+    {
+      "id": "25",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "casual",
+      "margin": -0.0366
+    },
+    {
+      "id": "26",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.127
+    },
+    {
+      "id": "27",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.3048
+    },
+    {
+      "id": "28",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.6229
+    },
+    {
+      "id": "29",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.3269
+    },
+    {
+      "id": "30",
+      "reviewed_category": "athletic",
+      "held_out_prediction": "athletic",
+      "margin": 0.1963
+    }
+  ]
+}

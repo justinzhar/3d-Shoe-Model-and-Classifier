@@ -1,0 +1,4 @@
+"id","ai_style","ai_colors","ai_brand","ai_logo_evidence","source_views"
+"03","athletic sneaker","blue, white, red","Nike","The logo is visible on the shoe, but it's not clear enough to confidently identify the brand.","03-gige1-masked.png; 03-gige2.png; 03-gige3.png; 03-cam1.png"
+"11","athletic sneaker","orange, blue, white","HOKA","The logo is visible on the side of the shoe, but it's not clear enough to read the brand name.","orange-running-shoe-left.png; 11-gige2.png; 11-gige3.png; 11-cam0.png"
+"20","athletic sneaker","yellow, white, black","unknown","no visible logo","yellow-refined-front.png; yellow-clean-top.png; 20-gige3.png; 20-cam0.png"

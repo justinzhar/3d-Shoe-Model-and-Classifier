@@ -1,0 +1,31 @@
+id,category,sport_style,style_status,colors,brand,brand_status,evidence
+01,casual,casual sneaker,photo-based,gray; off-white,Nike,visible mark,Side swoosh and perforated toe.
+02,athletic,running,likely,off-white; silver,Nike,visible mark,Swoosh outline on the mesh and synthetic overlays.
+03,athletic,running,likely,off-white; coral; blue,Nike,visible mark,Coral swoosh and blue heel rubber in the clear side photo.
+04,athletic,running,likely,black; silver,Mizuno,likely,Silver bird-like side mark and a sculpted running midsole.
+05,casual,casual sneaker,photo-based,burgundy; cream,Nike,visible mark,Cream swoosh and circular court-style tread.
+06,casual,casual sneaker,likely,black; charcoal,unknown,unknown,Dark plain upper and shallow segmented tread. Branding is unclear.
+07,athletic,running,likely,gray; blue,ASICS,likely,Intersecting outlined side stripes. The orange object behind the shoe is from the rack.
+08,athletic,running,likely,charcoal; teal; off-white,Brooks,likely,Teal curved side emblem and running-style mesh.
+09,athletic,running,likely,black; dark gray,ASICS,likely,Intersecting side stripes visible in two photos.
+10,casual,casual sneaker,photo-based,navy; cream,Nike,visible mark,Large light swoosh. Yellow bars in two photos come from the rack.
+11,athletic,running,photo-based,orange; navy; yellow,HOKA,visible text,HOKA wordmark is readable across the orange upper.
+12,athletic,running,likely,off-white; gray; orange,unknown,unknown,Light mesh upper and orange rubber. No clear brand mark.
+13,athletic,running,likely,navy; gray; cream,New Balance,visible mark,Outlined N on the side and gray running tread.
+14,athletic,athletic sneaker,photo-based,black; pink,unknown,unknown,Black upper and bright pink laces. Partial logo is ambiguous.
+15,athletic,running,photo-based,white; neon yellow; coral,Nike,visible mark,Black swoosh and bright laces above a coral midsole.
+16,athletic,running,likely,charcoal; teal; off-white,Brooks,likely,Teal curved side emblem and running-style mesh.
+17,athletic,running,likely,navy; cream,New Balance,visible mark,Outlined N and cream collar and midsole.
+18,athletic,running,likely,black; blue,unknown,unknown,Side graphics are visible but too unclear to distinguish the brand.
+19,athletic,athletic sneaker,photo-based,gray; black; off-white,Adidas,visible mark,Three parallel side stripes. Exact sport is unclear.
+20,athletic,running,photo-based,yellow; gray; black,New Balance,visible mark,Outlined N visible in multiple angles and rubber tread with no studs.
+21,athletic,running,likely,gray; purple,Brooks,likely,Curved side emblem and purple laces. No readable wordmark.
+22,athletic,running,likely,gray; silver; off-white,New Balance,visible mark,Large outlined N on the side and layered running-style upper.
+23,casual,casual sneaker,photo-based,off-white; cream,Nike,visible text,Nike lettering and pivot circles on the outsole. Perforated toe.
+24,athletic,running,photo-based,off-white; coral; black,Nike,visible mark,Black swoosh on a light upper with coral sole trim.
+25,athletic,athletic sneaker,likely,off-white; gray,unknown,unknown,Worn light upper. Side and heel photos give limited logo detail.
+26,athletic,running,photo-based,black; cream,HOKA,visible text,HOKA wordmark is readable above a thick light midsole.
+27,athletic,athletic sneaker,photo-based,black; off-white,unknown,unknown,Dark knit upper and segmented outsole. Brand and exact sport are unclear.
+28,athletic,trail/hiking,likely,charcoal; purple,unknown,unknown,Rugged outsole and violet laces. Yellow rack bars are visible outside the shoe.
+29,athletic,athletic sneaker,photo-based,black; white,unknown,unknown,Black upper and white heel trim. Brand and exact sport are unclear.
+30,athletic,trail/hiking,likely,gray; charcoal,unknown,unknown,Lugged outsole and reinforced upper suggest trail or hiking use.
